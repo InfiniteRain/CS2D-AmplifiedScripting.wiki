@@ -20,7 +20,7 @@ Also, we need a data table so that we have somewhere to hold the information abo
         list = {
             {name = "Umbrella", path = "gfx/hats/umbrella.png"},
             {name = "Party hat", path = "gfx/hats/partyhat.png"},
-            {name = "Pirate hat", path = "gfx/hats/piratehat.png}
+            {name = "Pirate hat", path = "gfx/hats/piratehat.png"}
         },
         
         -- The table which holds the data about players.
