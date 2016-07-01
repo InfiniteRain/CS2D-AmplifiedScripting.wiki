@@ -7,4 +7,5 @@ If you've found a bug and wish to report it, make a PM to Infinite Rain on Unrea
 Useful links:
 
 * [Unreal Software](http://www.unrealsoftware.de)
+* [My profile on Unreal Software](http://unrealsoftware.de/profile.php?userid=self)
 * [My GitHub](https://github.com/InfiniteRain/)
