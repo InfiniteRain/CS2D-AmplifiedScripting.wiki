@@ -106,4 +106,29 @@ Now, let's create a function which will be hooked to menu action so that we can 
 
 In this function, we check if the title of the menu is the title of the menu we need, which is `"Choose a hat"`. After that, we check if the pressed button is in the range of 1 to 9, so 0 (menu close) would not affect our hat. After all those checks happen, we set the player's hat ID to the one that was chosen. Then, if the player already has a hat image, free it. After that, we check if the hat with the said ID has a path to the hat image, if it has, then we overwrite the image field of the player with a new image of the chosen hat. If the hat with the said ID doesn't have a path to the hat image, then we simply dispose of the image instance of the player by setting it to false. To finish it all, we hook the function to the menu action.
 
-Now that we are done with the menu, we'll a way for the players to open it. We accomplish it by using `serveraction` hook. 
+Now that we are done with the menu, we'll need a way for the players to open it. We accomplish it by using the server action hook. 
+
+    local serverAction = function(player, action)
+        if action == 1 and player:getTeam() ~= 0 then
+            hats.showSelection(player)
+        end
+    end
+    
+    hats.hook.serverAction = cas.hook.new("serveraction", serverAction)
+
+This is self-explanatory. We simply check if the player has pressed the first server action (F2) and that he wasn't a spectator. Then, we open the menu. After all that, we hook the said function.
+
+As we all know, images disappear on round restart, which means that we'll need to redraw the hats on round start. We will accomplish this by using start round hook.
+
+    local startRound = function(mode)
+        for _, player in pairs(cas.player.getLivingPlayers()) do
+            if hats.player[player].hat then
+                hats.player[player].image = cas.playerImage.new(hats.list[hats.player[player].hat].path, "top", player)
+            end
+        end
+    end
+    
+    hats.hook.startRound = cas.hook.new("startround", startRound)
+
+In this function we iterate over all the living players and update their hat images, if they had a hat in the first place. Then we just hook the function start round action.
+
