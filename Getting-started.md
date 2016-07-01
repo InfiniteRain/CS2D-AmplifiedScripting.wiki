@@ -8,7 +8,7 @@ So let's start out by writing our first little mod. What is one of the simplest 
 
 First of all, of course, we have to load the CAS module, as shown above.
 
-`require("sys/lua/hats/lib/CS2D-AmplifiedScripting")` 
+    require("sys/lua/hats/lib/CS2D-AmplifiedScripting")
 
 My own style of coding usually dictates that a mod should have one global table sole purpose of which is to hold all the data about the mod. That means everything, including functions, variables, hooks and whatever else goes there. Let's call it `hats`, a simple name for a simple mod. The first thing to put there would be the list of hats, using which we can easily add/remove hats without any hassle. Since menu can only support only 9 buttons, it will limit the maximum number of hats to 9. We _could_ create an infinitely expanding menu, but it's too much work for a simple script.
 
@@ -48,7 +48,7 @@ Now we need to create a new table within `hats.player` whenever a player joins t
         hats.player[player] = nil
     end
 
-In the player data table, field `hat` will represent the ID of the hat player uses. If the player has no hat, then it is equaled to false. The `image` field will hold the instance of the image of hat.
+In the player data table, field `hat` will represent the ID of the hat player uses. If the player has no hat, then it is equaled to false. The `image` field will hold the instance of the image of the hat.
 
 Above we just declared local functions and did nothing to them. Now that we have them declared, we have to hook them to appropriate hooks. That's where the features of CAS kick in.
 
@@ -59,7 +59,7 @@ First of all, every class in CAS has a `new` static method which returns a fresh
 
 Now that we have two instances of hook class, we can call their methods. For example, if we no longer need a hook we can free it by using its methods like that: `hats.hook.join:free()`, but since we need it, we won't be freeing it.
 
-Now, let's create a function which shows the hat choice to player.
+Now, let's create a function which shows the hat choice to the player.
 
     function hats.showSelection(player)
         local menuTable = {
@@ -130,5 +130,99 @@ As we all know, images disappear on round restart, which means that we'll need t
     
     hats.hook.startRound = cas.hook.new("startround", startRound)
 
-In this function we iterate over all the living players and update their hat images, if they had a hat in the first place. Then we just hook the function start round action.
+In this function, we iterate over all the living players and update their hat images, if they had a hat in the first place. Then we just hook the function start round action.
 
+***
+That's it! Our first little mod is now done! Was it not shitty? _Not necessarily._ We did get to know CAS a bit more intimately, though. Feel free to proceed to next sections in order to get more detailed information.
+
+***
+Full code: 
+
+    require("sys/lua/hats/lib/CS2D-AmplifiedScripting")
+    
+    hats = { -- Global table.
+        -- The list of available hats.
+        list = {
+            {name = "No hat"},
+            {name = "Umbrella", path = "gfx/hats/umbrella.png"},
+            {name = "Party hat", path = "gfx/hats/partyhat.png"},
+            {name = "Pirate hat", path = "gfx/hats/piratehat.png"}
+        },
+        
+        -- The table which holds the data about players.
+        player = {},
+        
+        -- The table which holds the hook instances.
+        hook = {}
+    }
+    
+    local joinHook = function(player)
+        -- Adding a new player entry into the player data table.
+        hats.player[player] = {
+            hat = false,
+            image = false
+        }
+    end
+    
+    local leaveHook = function(player)
+        -- Erasing the player entry from the player data table.
+        hats.player[player] = nil
+    end
+    
+    hats.hook.join = cas.hook.new("join", joinHook)
+    hats.hook.leave = cas.hook.new("leave", leaveHook)
+    
+    function hats.showSelection(player)
+        local menuTable = {
+            title = "Choose a hat",
+            buttons = {}
+        }
+
+        for id, hat in pairs(hats.list) do
+            table.insert(menuTable.buttons, 
+                {
+                    caption = hat.name, 
+                    disabled = (hats.player[player].hat == id)
+                })
+        end
+        
+        player:openMenu(player)
+    end
+    
+    local menuHook = function(player, title, button)
+        if title == "Choose a hat" then
+            if button >= 1 and button <= 9 then
+                hats.player[player].hat = button
+                
+                if hats.player[player].image then
+                    hats.player[player].image:free()
+                end
+                	
+                if hats.list[hats.player[player].hat].path then
+                    hats.player[player].image = cas.playerImage.new(hats.list[hats.player[player].hat].path, "top", player)
+                else
+                    hats.player[player].image = false
+                end   
+            end
+        end
+    end
+
+    hats.hook.menu = cas.hook.new("menu", menuHook)
+    
+    local serverAction = function(player, action)
+        if action == 1 and player:getTeam() ~= 0 then
+            hats.showSelection(player)
+        end
+    end
+    
+    hats.hook.serverAction = cas.hook.new("serveraction", serverAction)
+    
+    local startRound = function(mode)
+        for _, player in pairs(cas.player.getLivingPlayers()) do
+            if hats.player[player].hat then
+                hats.player[player].image = cas.playerImage.new(hats.list[hats.player[player].hat].path, "top", player)
+            end
+        end
+    end
+    
+    hats.hook.startRound = cas.hook.new("startround", startRound)
