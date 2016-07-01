@@ -18,6 +18,7 @@ Also, we need a player data table so that we have somewhere to hold the informat
     hats = { -- Global table.
         -- The list of available hats.
         list = {
+            {name = "No hat"},
             {name = "Umbrella", path = "gfx/hats/umbrella.png"},
             {name = "Party hat", path = "gfx/hats/partyhat.png"},
             {name = "Pirate hat", path = "gfx/hats/piratehat.png"}
@@ -30,7 +31,7 @@ Also, we need a player data table so that we have somewhere to hold the informat
         hook = {}
     }
 
-So, as you can see, within the hat list above, `name` represents the name of the hat (obviously), which will be displayed in the hat menu, `path` represents the path to the image file. I think it's not hard to understand.
+So, as you can see, within the hat list above, `name` represents the name of the hat (obviously), which will be displayed in the hat menu, `path` represents the path to the image file. What is important, is that if the hat won't have the image path, then it will count as no hat.
 
 Now we need to create a new table within `hats.player` whenever a player joins the server and then clear the said table when the player leaves the server. We'll need to use `join` and `leave` hooks.
 
@@ -70,7 +71,39 @@ Now, let's create a function which shows the hat choice to player.
             table.insert(menuTable.buttons, 
                 {
                     caption = hat.name, 
-                    disabled = (hats.player[player].hat == id and true or false)
+                    disabled = (hats.player[player].hat == id)
                 })
         end
+        
+        player:openMenu(player)
     end
+
+In CAS, in order to open up a menu for a player, you don't pass a string which represents it. Instead, you pass a table which holds the information about the menu you wish to open for a player. Menu table has two mandatory fields, `title` and `buttons`. The `title` field represents the title of the menu (obviously) while the `buttons` represents the list of buttons which the said menu will have. The `buttons` field is a table which holds up to 9 tables within itself, these tables have one mandatory field, `caption`, which represents the caption the button will have. [Click here]() to learn more about the menu representing tables.
+
+Okay, so the function will take an instance of `cas.player` as an argument, this is the player the menu will be opening for. Inside the function, we started off with creating the menu representing table, we added the title and the empty table of buttons, which we'll fill in the loop coming up next. This loop iterates over our list of hats and adds the buttons with the captions represented there. The last step for that function is to open the menu for the player. We accomplish it by using `openMenu` field of the player instance and passing the menu representing table to it. The button will be disabled if it represents the hat the player is already wearing.
+
+Now, let's create a function which will be hooked to menu action so that we can get output from the menu that was opened to the player.
+
+    local menuHook = function(player, title, button)
+        if title == "Choose a hat" then
+            if button >= 1 and button <= 9 then
+                hats.player[player].hat = button
+                
+                if hats.player[player].image then
+                    hats.player[player].image:free()
+                end
+                	
+                if hats.list[hats.player[player].hat].path then
+                    hats.player[player].image = cas.playerImage.new(hats.list[hats.player[player].hat].path, "top", player)
+                else
+                    hats.player[player].image = false
+                end   
+            end
+        end
+    end
+
+    hats.hook.menu = cas.hook.new("menu", menuHook)
+
+In this function, we check if the title of the menu is the title of the menu we need, which is `"Choose a hat"`. After that, we check if the pressed button is in the range of 1 to 9, so 0 (menu close) would not affect our hat. After all those checks happen, we set the player's hat ID to the one that was chosen. Then, if the player already has a hat image, free it. After that, we check if the hat with the said ID has a path to the hat image, if it has, then we overwrite the image field of the player with a new image of the chosen hat. If the hat with the said ID doesn't have a path to the hat image, then we simply dispose of the image instance of the player by setting it to false. To finish it all, we hook the function to the menu action.
+
+Now that we are done with the menu, we'll a way for the players to open it. We accomplish it by using `serveraction` hook. 
