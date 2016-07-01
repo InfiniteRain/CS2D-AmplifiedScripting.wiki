@@ -12,7 +12,7 @@ First of all, of course, we have to load the CAS module, as shown above.
 
 My own style of coding usually dictates that a mod should have one global table sole purpose of which is to hold all the data about the mod. That means everything, including functions, variables, hooks and whatever else goes there. Let's call it `hats`, a simple name for a simple mod. The first thing to put there would be the list of hats, using which we can easily add/remove hats without any hassle. Since menu can only support only 9 buttons, it will limit the maximum number of hats to 9. We _could_ create an infinitely expanding menu, but it's too much work for a simple script.
 
-Also, we need a data table so that we have somewhere to hold the information about the current hat at as well as a table to hold the instances of hooks at. Let's just call them `players` and `hook`.
+Also, we need a player data table so that we have somewhere to hold the information about the current hat. We also need a table to hold the instances of hooks at. Let's just call them `player` and `hook`.
 
 
     hats = { -- Global table.
