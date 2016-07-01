@@ -32,7 +32,7 @@ Also, we need a player data table so that we have somewhere to hold the informat
 
 So, as you can see, within the hat list above, `name` represents the name of the hat (obviously), which will be displayed in the hat menu, `path` represents the path to the image file. I think it's not hard to understand.
 
-Now we need to create a new table within `hats.player` whenever a player joins the server, we need to clear said table as the player leaves the server, too. We'll need to use `join` and `leave` hooks.
+Now we need to create a new table within `hats.player` whenever a player joins the server and then clear the said table when the player leaves the server. We'll need to use `join` and `leave` hooks.
 
     local joinHook = function(player)
         -- Adding a new player entry into the player data table.
