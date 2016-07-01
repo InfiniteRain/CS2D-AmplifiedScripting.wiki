@@ -1,8 +1,8 @@
-# 1. Installation.
+# 1. Installation
 
 In order to properly install this API, first of all, download it, then put the folder of the API into the folder you store you dependencies at (usually, the path of such folder looks something like `sys/lua/<project name>/lib/`). Then, in the main script, before doing anything else, you should load the module using the `require` function. It should look like that: `require("sys/lua/myProject/lib/CS2D-AmplifiedScripting")`. Now that the API is loaded, you have access to the `cas` table which holds everything this API has to offer. By the way, for future reference, CAS stands for **C**S2D **A**mplified **S**cripting.
 
-# 2. Basic usage.
+# 2. Basic mod
 
 So let's start out by writing our first little mod. What is one of the most simplest things to do in CS2D and what did everyone start off from? That's right, a shitty hat script. Let's try and make it not shitty, though.
 
