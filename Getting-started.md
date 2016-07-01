@@ -38,7 +38,7 @@ Now we need to create a new table within `hats.player` whenever a player joins t
     local joinHook = function(player)
         -- Adding a new player entry into the player data table.
         hats.player[player] = {
-            hat = false,
+            hat = 1,
             image = false
         }
     end
@@ -48,7 +48,7 @@ Now we need to create a new table within `hats.player` whenever a player joins t
         hats.player[player] = nil
     end
 
-In the player data table, field `hat` will represent the ID of the hat player uses. If the player has no hat, then it is equaled to false. The `image` field will hold the instance of the image of the hat.
+In the player data table, field `hat` will represent the ID of the hat player uses. The `image` field will hold the instance of the image of the hat.
 
 Above we just declared local functions and did nothing to them. Now that we have them declared, we have to hook them to appropriate hooks. That's where the features of CAS kick in.
 
@@ -75,7 +75,7 @@ Now, let's create a function which shows the hat choice to the player.
                 })
         end
         
-        player:openMenu(player)
+        player:openMenu(menuTable)
     end
 
 In CAS, in order to open up a menu for a player, you don't pass a string which represents it. Instead, you pass a table which holds the information about the menu you wish to open for a player. Menu table has two mandatory fields, `title` and `buttons`. The `title` field represents the title of the menu (obviously) while the `buttons` represents the list of buttons which the said menu will have. The `buttons` field is a table which holds up to 9 tables within itself, these tables have one mandatory field, `caption`, which represents the caption the button will have. [Click here]() to learn more about the menu representing tables.
@@ -159,7 +159,7 @@ Full code:
     local joinHook = function(player)
         -- Adding a new player entry into the player data table.
         hats.player[player] = {
-            hat = false,
+            hat = 1,
             image = false
         }
     end
@@ -186,7 +186,7 @@ Full code:
                 })
         end
         
-        player:openMenu(player)
+        player:openMenu(menuTable)
     end
     
     local menuHook = function(player, title, button)
