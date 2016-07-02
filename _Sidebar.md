@@ -1,4 +1,4 @@
 * [Home]()
 * [Getting Started]()
-* * [Installing CAS]()
-* * [Writing a Basic Mod]()
+*     [Installing CAS]()
+*     [Writing a Basic Mod]()
