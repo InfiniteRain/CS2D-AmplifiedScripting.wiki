@@ -6,7 +6,7 @@ In order to properly install this API, first of all, download it, then put the f
 
 So let's start out by writing our first little mod. If you don't want to waste your time on that, feel free to proceed to the next section for more detailed information. 
 
-What is one of the simplest things to do in CS2D and what did everyone start off from? That's right, a shitty hat script. Let's try and make it not shitty, though.
+We all start with a shitty classes script but what I'm going to show you today is something just as cancerous - a hat script.
 
 First of all, of course, we have to load the CAS module, as shown above.
 
