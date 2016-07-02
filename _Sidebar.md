@@ -19,7 +19,7 @@
 &emsp;&emsp;&emsp;[2.2.6.1 - Item Type]()<br>
 &emsp;&emsp;[2.2.7 - Player]()<br>
 &emsp;&emsp;[2.2.8 - Dynamic Object]()<br>
-&emsp;&emsp;&emsp;[2.2.8.1 - Dynamic Object Type]()<br>
+&emsp;&emsp;&emsp;[2.2.8.1 - Dyn. Object Type]()<br>
 &emsp;&emsp;[2.2.9 - Image]()<br>
 &emsp;&emsp;&emsp;[2.2.9.1 - Map Image]()<br>
 &emsp;&emsp;&emsp;[2.2.9.2 - HUD Image]()<br>
