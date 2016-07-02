@@ -1,4 +1,4 @@
-### Welcome to the CS2D Amplified Scripting wiki!
+# Welcome to the CS2D Amplified Scripting wiki!
 
 This is where all of the documentation is. Use this page for reference if you meet any difficulties or just need some basic information on what this API is all about.
 
