@@ -24,4 +24,4 @@
 &emsp;&emsp;[2.2.12 - Map]()<br>
 &emsp;&emsp;[2.2.13 - Tile]()<br>
 &emsp;&emsp;[2.2.14 - Hud Text]()<br>
-&emsp;&emsp;[2.2.15 - Projectil]()<br>
+&emsp;&emsp;[2.2.15 - Projectile]()<br>
