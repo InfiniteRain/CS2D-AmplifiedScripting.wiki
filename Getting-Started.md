@@ -1,5 +1,7 @@
 # 1 - Getting Started.
 
+This section should get you started on using CAS. You will learn how to install and use CAS.
+
 ## 1.1 - Installation
 
 In order to properly install this API, first of all, download it, then put the folder of the API into the folder you store you dependencies at (usually, the path of such folder looks something like `sys/lua/<project name>/lib/`). Then, in the main script, before doing anything else, you should load the module using the `require` function. It should look like that: `require("sys/lua/myProject/lib/CS2D-AmplifiedScripting")`. Now that the API is loaded, you have access to the `cas` table which holds everything this API has to offer. By the way, for future reference, CAS stands for **C**S2D **A**mplified **S**cripting.
