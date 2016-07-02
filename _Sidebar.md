@@ -16,9 +16,14 @@
 &emsp;&emsp;[2.2.4 - Timer]()<br>
 &emsp;&emsp;[2.2.5 - Hook]()<br>
 &emsp;&emsp;[2.2.6 - Item]()<br>
+&emsp;&emsp;&emsp;[2.2.6.1 - Item Type]()<br>
 &emsp;&emsp;[2.2.7 - Player]()<br>
 &emsp;&emsp;[2.2.8 - Dynamic Object]()<br>
+&emsp;&emsp;&emsp;[2.2.8.1 - Dynamic Object Type]()<br>
 &emsp;&emsp;[2.2.9 - Image]()<br>
+&emsp;&emsp;&emsp;[2.2.9.1 - Map Image]()<br>
+&emsp;&emsp;&emsp;[2.2.9.2 - HUD Image]()<br>
+&emsp;&emsp;&emsp;[2.2.9.3 - Player Image]()<br>
 &emsp;&emsp;[2.2.10 - Entity]()<br>
 &emsp;&emsp;[2.2.11 - Game]()<br>
 &emsp;&emsp;[2.2.12 - Map]()<br>
