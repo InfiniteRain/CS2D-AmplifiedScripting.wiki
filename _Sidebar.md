@@ -7,4 +7,21 @@
 [1 - Getting Started](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Getting-Started#1---getting-started)<br>
 &emsp;[1.1 - Installation](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Getting-Started#11---installation)<br>
 &emsp;[1.2 - Basic Mod](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Getting-Started#12---basic-mod)<br>
-
+[2 - The API]()<br>
+&emsp;[2.1 - OOP Module]()<br>
+&emsp;[2.2 - CAS Classes]()<br>
+&emsp;&emsp;[2.2.1 - Color]()<br>
+&emsp;&emsp;[2.2.2 - Console]()<br>
+&emsp;&emsp;[2.2.3 - Debug]()<br>
+&emsp;&emsp;[2.2.4 - Timer]()<br>
+&emsp;&emsp;[2.2.5 - Hook]()<br>
+&emsp;&emsp;[2.2.6 - Item]()<br>
+&emsp;&emsp;[2.2.7 - Player]()<br>
+&emsp;&emsp;[2.2.8 - Dynamic Object]()<br>
+&emsp;&emsp;[2.2.9 - Image]()<br>
+&emsp;&emsp;[2.2.10 - Entity]()<br>
+&emsp;&emsp;[2.2.11 - Game]()<br>
+&emsp;&emsp;[2.2.12 - Map]()<br>
+&emsp;&emsp;[2.2.13 - Tile]()<br>
+&emsp;&emsp;[2.2.14 - Hud Text]()<br>
+&emsp;&emsp;[2.2.15 - Projectil]()<br>
