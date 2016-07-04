@@ -12,6 +12,42 @@ The OOP module of CAS actually consists of only a single Lua function, called `c
 
 This OOP module also supports inheritence. The `cas.class` function can actually take a single argument. If you pass another class as an argument to the `cas.class` function, then the newly created class will inherit all the properties of the passed class. All children get an instance field `super`, which is used to access the values of the parent class. The `super` field can actually be called as a method, in that case the constructor of the parent class will be called. It can also be used as a table, in which case it will just act like the parent class.
 
-Well, that pretty much sums it up. But even then, I'll show you a practical example on how to use it. Let's say that we want to create an RPG mod and we are working on the enemies players can fight. What an enemy usually has? Well, first and foremost, it has to be located somewhere on the map, so that means that a monster has to have a position.
+Well, that pretty much sums it up. But even then, I'll show you a practical example on how to use it. Let's say that we want to create an RPG mod and we are working on the enemies players can fight. What an enemy usually has? Well, first and foremost, it has to be located somewhere on the map, so that means that a monster has to have a position. We also want to limit the number of spawned enemies for performance reasons, that means that we'll need a static field which keeps track of the number of currently spawned enemies. We want to have two enemies which have different sprites and amount of health, so we'll create a base class and make it parent for two different types of enemies.
 
-    ourBasicClass = cas.class()
+    -- BASE CLASS
+    baseEnemy = cas.class() -- Creating the class.
+    
+    baseEnemy.enemyCount = 0 -- Static field which keeps track of the number of enemies.
+    
+    function baseEnemy:constructor(x, y)
+        self._x = x
+        self._y = y
+
+        baseEnemy.enemyCount = baseEnemy.enemyCount + 1
+    end
+    
+    function baseEnemy:destructor()
+        baseEnemy.enemyCount = baseEnemy.enemyCount - 1
+    end
+
+    -- CHILDREN
+
+    -- EVIL CHICKEN
+    evilChicken = cas.class(baseEnemy) -- Creating class and inherit properties from the base enemy class.
+    
+    function evilChicken:constructor(x, y)
+        self:super(x, y)
+
+        self._health = 200
+        self._imagePath = "gfx/enemies/evil_chicken.png" 
+    end
+    
+    -- EVIL BOB
+    evilBob = cas.class(baseEnemy)
+
+    function evilBob:constructor(x, y)
+        self:super(x, y)
+
+        self._health = 300
+        self._imagePath = "gfx/enemies/bob_the_cat.png"
+    end
