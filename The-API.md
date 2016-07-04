@@ -23,6 +23,10 @@ Well, that pretty much sums it up. But even then, I'll show you a practical exam
         self._x = x
         self._y = y
 
+        if baseEnemy.enemyCount >= 10 then
+            error("Enemy limit was reached!", 2)
+	end
+
         baseEnemy.enemyCount = baseEnemy.enemyCount + 1
     end
     
