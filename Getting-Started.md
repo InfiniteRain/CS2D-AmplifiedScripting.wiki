@@ -1,6 +1,6 @@
 # 1 - Getting Started.
 
-This section should get you started on using CAS. You will learn how to install and use CAS.
+This section should get you started on using CAS, it shows how to load the module and the basic usage.
 
 ## 1.1 - Installation
 
