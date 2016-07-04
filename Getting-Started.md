@@ -220,3 +220,5 @@ Full code:
     end
     
     hats.hook.startRound = cas.hook.new("startround", startRound)
+
+[Section 2 - The API]()
