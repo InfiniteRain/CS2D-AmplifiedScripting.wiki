@@ -61,4 +61,4 @@ Metamethod | Description
 
 ---
 
-[Section 2.2.2 - Debug]()
+[Section 2.2.2 - Debug](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Debug#222---debug)
