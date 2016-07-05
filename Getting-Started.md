@@ -221,4 +221,6 @@ Full code:
     
     hats.hook.startRound = cas.hook.new("startround", startRound)
 
+---
+
 [Section 2 - The API](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/The-API#2---the-api)
