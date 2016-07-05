@@ -54,4 +54,6 @@ So, in the code above, we have created the base class for our enemies. After tha
 
 Both of the following classes inherit properties of the base class. In the constructors of these classes, the first thing we do is calling the constructors of the parent class, that way we set up the current classes without needing to re-write everything written in the base class. After that, we give them different health and paths to the images of the enemies themselves. So every derived class now has the position, health and path to the image, the check for the enemy limit happens aswell (because the constructor of the parent was called).
 
+---
+
 [Section 2.2 - CAS Classes](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/CAS-Classes#22---cas-classes)
