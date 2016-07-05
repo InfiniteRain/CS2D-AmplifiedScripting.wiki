@@ -59,4 +59,6 @@ Metamethod | Description
         :setPosition(320, 340) -- Setting its position.
         :setColor(MY_COLOR ) -- Changing its color to the color of the instance, which was changed to black.
 
+---
+
 [Section 2.2.2 - Debug]()
