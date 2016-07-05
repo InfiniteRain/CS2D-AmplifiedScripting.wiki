@@ -25,3 +25,7 @@ isActive() | Gets whether or not the logging is active.
     DEBUGGER:log("This message won't show up.")
     DEBUGGER:setActive(true)
     DEBUGGER:log("This message will show up.")
+
+---
+
+[Section 2.2.3 - Console]()
