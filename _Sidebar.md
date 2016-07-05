@@ -11,7 +11,7 @@
 &emsp;[2.1 - The OOP Module](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/The-OOP-Module#21---the-oop-module)<br>
 &emsp;[2.2 - CAS Classes](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/CAS-Classes#22---cas-classes)<br>
 &emsp;&emsp;[2.2.1 - Color](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Color#221-color)<br>
-&emsp;&emsp;[2.2.2 - Debug]()<br>
+&emsp;&emsp;[2.2.2 - Debug](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Debug#222---debug)<br>
 &emsp;&emsp;[2.2.3 - Console]()<br>
 &emsp;&emsp;[2.2.4 - Timer]()<br>
 &emsp;&emsp;[2.2.5 - Hook]()<br>
