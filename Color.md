@@ -51,13 +51,13 @@ Metamethod | Description
     
     MY_IMAGE = cas.hudImage.new("gfx/block.bmp") -- Creating the first test image.
         :setPosition(320, 240) -- Setting its position.
-        :setColor(MY_COLOR ) -- Setting its color to the color of the newly created instance.
+        :setColor(MY_COLOR) -- Setting its color to the color of the newly created instance.
     
     MY_COLOR :setRGB(0, 0, 0) -- Changing the color value to black.
     
     MY_ANOTHER_IMAGE = cas.hudImage.new("gfx/block.bmp") -- Creating the second test image.
         :setPosition(320, 340) -- Setting its position.
-        :setColor(MY_COLOR ) -- Changing its color to the color of the instance, which was changed to black.
+        :setColor(MY_COLOR) -- Changing its color to the color of the instance, which was changed to black.
 
 ---
 
