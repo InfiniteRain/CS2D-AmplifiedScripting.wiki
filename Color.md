@@ -43,4 +43,4 @@ Method name | Description
 
 Metamethod | Description
 --- | ---
-`__tostring` | Converts color values into CS2D coloring format string, which is `©<red><green><blue>`. Adds necessary zeros when needed. For example, if red, green and blue values of an instance are 10, 50, 100; calling a tostring() Lua function on this instance will return a string which looks like `©010050100`.
+`__tostring` | Converts color values into CS2D coloring format string, which looks like `©<red><green><blue>`. Adds necessary zeros when needed. For example, if red, green and blue values of an instance are 10, 50, 100; calling the tostring() Lua function on this instance will return a string which looks like `©010050100`.
