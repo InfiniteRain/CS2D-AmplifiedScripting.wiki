@@ -7,3 +7,4 @@ The color class, declared as `cas.color` in CAS, is used for color representatio
 Method name | Description
 --- | ---
 setRGB(red, green, blue) | Sets the color values the instance should represent.
+kek | kek
