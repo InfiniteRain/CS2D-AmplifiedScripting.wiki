@@ -8,7 +8,7 @@ Parameters | Description
 --- | ---
 `cas.color.new(red, green, blue)` | The parameters represent the color values the instance should hold.
 
-**Static field**
+**Static fields**
 
 Field name | Description
 --- | ---
