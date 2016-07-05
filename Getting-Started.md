@@ -1,6 +1,6 @@
 # 1 - Getting Started.
 
-This section should get you started on using CAS, it shows how to load the module and the basic usage.
+This section should get you started on using CAS, it shows how to load the module and the basic usage. Please note that if you plan on using CAS, abstain from using standard CS2D API since it might break a lot of things within your mod. Remember, there isn't anything this API can't do which standard CS2D API can.
 
 ## 1.1 - Installation
 
