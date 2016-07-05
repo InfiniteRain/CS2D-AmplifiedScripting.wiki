@@ -1,4 +1,4 @@
-### Color
+### 2.2.1 Color
 
 The color class, declared as `cas.color` in CAS, is used for color representation for everything that has anything to do with color. For example, colored text for hud text/message? Takes in `cas.color`. Colored image? Also uses `cas.color`.
 
@@ -44,3 +44,17 @@ Method name | Description
 Metamethod | Description
 --- | ---
 `__tostring` | Converts color values into CS2D coloring format string, which looks like `©<red><green><blue>`. Adds necessary zeros when needed. For example, if red, green and blue values of an instance are 10, 50, 100; calling the tostring() Lua function on this instance will return a string which looks like `©010050100`.
+
+**Example**
+
+    myColor = cas.color.new(128, 77, 150) -- Creating a new instance of color.
+    
+    MY_IMAGE = cas.hudImage.new("gfx/block.bmp") -- Creating the first test image.
+        :setPosition(320, 240) -- Setting its position.
+        :setColor(myColor) -- Setting its color to the color of the newly created instance.
+    
+    myColor:setRGB(0, 0, 0) -- Changing the color value to black.
+    
+    MY_ANOTHER_IMAGE = cas.hudImage.new("gfx/block.bmp") -- Creating the second test image.
+        :setPosition(320, 340) -- Setting its position.
+        :setColor(myColor) -- Changing its color to the color of the instance, which was changed to black.
