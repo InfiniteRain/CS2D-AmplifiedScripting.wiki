@@ -28,4 +28,4 @@ Method name | Description
 
 ---
 
-[Section 2.2.3 - Console]()
+[Section 2.2.3 - Console](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Console#223---console)
