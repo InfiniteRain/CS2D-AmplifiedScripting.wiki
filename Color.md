@@ -6,7 +6,7 @@ The color class, declared as `cas.color` in CAS, is used for color representatio
 
 Parameters | Description
 --- | ---
-`cas.color.new(red, green, blue)` | The parameters represent the color values the instance should hold.
+<code>new(red,&nbsp;green,&nbsp;blue)</code> | The parameters represent the color values the instance should hold.
 
 **Static fields**
 
