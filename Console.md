@@ -14,3 +14,7 @@ Method name | Description
     cas.console.parse("mp_infammo", 1)
     cas.console.parse("mp_hud", 0)
     cas.console.print("Settings were set successfully.", cas.color.white)
+
+---
+
+[Section 2.2.4 - Timer]
