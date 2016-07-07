@@ -6,7 +6,7 @@ The debug class, declared as `cas.debug` in CAS, is used for debug logging/messa
 
 Parameters | Description
 --- | ---
-`new(color, tag)` | The `color` parameter should be an instance of `cas.color` as it represents the color of the message. The `tag` parameter represents the tag which gets put into the debug logs/messages to differentiate the messages/logs.
+<code>new(color,&nbsp;tag)</code> | The `color` parameter should be an instance of `cas.color` as it represents the color of the message. The `tag` parameter represents the tag which gets put into the debug logs/messages to differentiate the messages/logs.
 
 **Instance methods**
 
