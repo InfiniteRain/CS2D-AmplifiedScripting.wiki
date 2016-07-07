@@ -6,7 +6,7 @@ The console class is used for basic console functions. At this moment this class
 
 Method name | Description
 --- | ---
-`cas.console.parse(command, ...)` | Will execute a CS2D console command. Any extra argument for this method will act as a parameter for the console command. Any extra parameter for the command will be incapsulated into quotation marks. For example, `cas.console.parse("mp_infammo", 1)` will execute the command in a following way: `mp_infammo "1"`.
+`cas.console.parse(command, ...)` | Will execute a CS2D console command. Any extra argument for this method will act as a parameter for the console command. Any extra parameter for the command will be incapsulated into quotation marks. For example, `cas.console.parse("mp_infammo", 1)` will execute the command in the following way: `mp_infammo "1"`.
 `cas.console.print(message [, color])` | Will print a message into the CS2D console. If you provide a `cas.color` instance in the second argument, it will appear in the provided color.
 
 **Example**
