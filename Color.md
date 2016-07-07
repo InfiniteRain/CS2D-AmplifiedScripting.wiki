@@ -12,19 +12,19 @@ Parameters | Description
 
 Field name | Description
 --- | ---
-`cas.color.white` | An instance of `cas.color`, represents the color white (255 255 255).
-`cas.color.lightGray` | An instance of `cas.color`, represents the color light gray (196 196 196).
-`cas.color.gray` | An instance of `cas.color`, represents the color gray (128 128 128).
-`cas.color.darkGray` | An instance of `cas.color`, represents the color dark gray (64 64 64).
-`cas.color.black` | An instance of `cas.color`, represents the color black (0 0 0).
-`cas.color.red` | An instance of `cas.color`, represents the color red (255 0 0).
-`cas.color.pink` | An instance of `cas.color`, represents the color pink (255 0 128).
-`cas.color.orange` | An instance of `cas.color`, represents the color orange (255 128 0).
-`cas.color.yellow` | An instance of `cas.color`, represents the color yellow (255 255 0).
-`cas.color.green` | An instance of `cas.color`, represents the color green (0 255 0).
-`cas.color.magenta` | An instance of `cas.color`, represents the color magenta (255 0 255).
-`cas.color.cyan` | An instance of `cas.color`, represents the color cyan (0 255 255).
-`cas.color.blue` | An instance of `cas.color`, represents the color blue (0 0 255).
+`white` | An instance of `cas.color`, represents the color white (255 255 255).
+`lightGray` | An instance of `cas.color`, represents the color light gray (196 196 196).
+`gray` | An instance of `cas.color`, represents the color gray (128 128 128).
+`darkGray` | An instance of `cas.color`, represents the color dark gray (64 64 64).
+`black` | An instance of `cas.color`, represents the color black (0 0 0).
+`red` | An instance of `cas.color`, represents the color red (255 0 0).
+`pink` | An instance of `cas.color`, represents the color pink (255 0 128).
+`orange` | An instance of `cas.color`, represents the color orange (255 128 0).
+`yellow` | An instance of `cas.color`, represents the color yellow (255 255 0).
+`green` | An instance of `cas.color`, represents the color green (0 255 0).
+`magenta` | An instance of `cas.color`, represents the color magenta (255 0 255).
+`cyan` | An instance of `cas.color`, represents the color cyan (0 255 255).
+`blue` | An instance of `cas.color`, represents the color blue (0 0 255).
 
 **Instance methods**
 
