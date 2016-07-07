@@ -17,4 +17,4 @@ Method name | Description
 
 ---
 
-[Section 2.2.4 - Timer]
+[Section 2.2.4 - Timer]()
