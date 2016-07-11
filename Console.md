@@ -1,6 +1,6 @@
 ### 2.2.3 - Console
 
-The console class is used for basic console functions. At this moment this class has only two static methods, but it's possible that some new functionality will be added to this class.
+The console class, declared as `cas.console`, is used for basic console functions. At this moment this class has only two static methods, but it's possible that some new functionality will be added to this class.
 
 **Static methods**
 
