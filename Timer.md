@@ -14,7 +14,7 @@ Parameters | Description
 
 | Description |
 | ----------- |
-| Properly disposes of the timer. If it is being run constantly, stops it and frees all the memory allocated for this instance. If it is being run, but not constantly, will finish the remaining repetitions and only then free the memory allocated for this instance. That way you can start a timer without needing to save the instance, like that: `cas.timer.new(cas.console.print):start(1000, 10, "Hello world!")`, which will print out "Hello world!" ten times with an interval of one second without saving the instance of the object. |
+| Properly disposes of the timer. If it is being run constantly, stops it and frees all the memory allocated for this instance. If it is being run, but not constantly, will finish the remaining repetitions and only then free the memory allocated for this instance. That way you can start a timer without needing to save the instance, like that: `cas.timer.new(cas.console.print):start(1000, 10, "Hello world!")`, which will print out "Hello world!" ten times with an interval of one second without saving the instance of the class. |
 
 **Instance methods**
 
