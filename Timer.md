@@ -29,9 +29,9 @@ Method name | Description
 
 **Examples**
 
-    AD_TIMER = cas.timer.new(cas.console.print)
+    AD_TIMER = cas.timer.new(cas.game.messageToChat)
         :startConstantly(60000, "This ad message will show up every minute.")
-    SOME_OTHER_TIMER = cas.timer.new(function() cas.console.print("This message will show up 5 times.") end)
+    SOME_OTHER_TIMER = cas.timer.new(function() cas.game.messageToChat("This message will show up 5 times.") end)
         :start(1000, 5)
 
 ---
