@@ -30,9 +30,9 @@ Method name | Description
 **Examples**
 
     AD_TIMER = cas.timer.new(cas.console.print)
-        :runConstantly(60000, "This ad message will show up every minute.")
+        :startConstantly(60000, "This ad message will show up every minute.")
     SOME_OTHER_TIMER = cas.timer.new(function() cas.console.print("This message will show up 5 times.") end)
-        :run(1000, 5)
+        :start(1000, 5)
 
 ---
 
