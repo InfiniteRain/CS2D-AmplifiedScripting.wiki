@@ -1,3 +1,24 @@
 ### 2.2.4 - Timer
 
-The timer class is used to use 
+The timer class, declared as `cas.timer`, holds the same functionality as standard timers of CS2D's API, but is much more user friendly to use. First of all, you don't pass a string as an argument to represent the function, but instead, you pass the function itself. Moreover, it supports more than one parameter, as apposed to standard timers of CS2D's API.
+
+Each instance has a function tied to it, so a timer can easily be stopped/started without worrying about it accidentally stopping the wrong timer or all timers altogether. This prevents a lot of bugs.
+
+**Constructor**
+
+Parameters | Description
+--- | ---
+`new(func)` | The timer function, which is represented by `func` parameter, is the function which runs whenever the timer's cycle had ended.
+
+**Destructor**
+
+| Description |
+| ----------- |
+| Properly disposes of the timer. If it is being run constantly, stops it and frees all the memory allocated for this instance. If it is being run, but not constantly, will finish the remaining repetitions and only then free the memory allocated for this instance. That way you can start a timer without needing to save the instance, like that: `cas.timer.new(cas.console.print):start(1000, 10, "Hello world!")`, which will print out "Hello world!" ten times with an interval of one second without saving the instance of the object. |
+
+**Instance methods**
+
+Method name | Description
+--- | ---
+<code>start(milliseconds,&nbsp;repetitions&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` milliseconds and `repetitions` repetitions. If any extra parameters passed, they get passed to the timer function.
+<code>startConstantly(milliseconds&nbsp;[,&nbsp;...])</code> | Kek
