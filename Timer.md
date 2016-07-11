@@ -20,5 +20,19 @@ Parameters | Description
 
 Method name | Description
 --- | ---
-<code>start(milliseconds,&nbsp;repetitions&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` milliseconds and `repetitions` repetitions. If any extra parameters passed, they get passed to the timer function.
-<code>startConstantly(milliseconds&nbsp;[,&nbsp;...])</code> | Kek
+<code>start(milliseconds,&nbsp;repetitions&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` with `repetitions` repetitions. If any extra parameters passed, they get passed to the timer function.
+<code>startConstantly(milliseconds&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` with infinite repetitions. If any extra parameters passed, they get passed to the timer function.
+`stop()` | Stops the timer.
+`isRunning()` | Returns `true` if the timer is currently running (constantly or not), `false` otherwise.
+`isRunningConstantly()` | Returns `trye` if the timer is being constantly run, `false` otherwise.
+`getRepetitions()` | Returns the number of current repetition.
+
+**Examples**
+
+    AD_TIMER = cas.timer.new(cas.console.print)
+        :runConstantly(60000, "This ad message will show up every minute.")
+    SOME_OTHER_TIMER = cas.timer.new(function() cas.console.print("This message will show up 5 times.") end)
+        :run(1000, 5)
+
+---
+
