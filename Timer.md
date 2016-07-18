@@ -24,7 +24,7 @@ Method name | Description
 <code>startConstantly(milliseconds&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` with infinite repetitions. If any extra parameters passed, they get passed to the timer function.
 `stop()` | Stops the timer.
 `isRunning()` | Returns `true` if the timer is currently running (constantly or not), `false` otherwise.
-`isRunningConstantly()` | Returns `trye` if the timer is being constantly run, `false` otherwise.
+`isRunningConstantly()` | Returns `true` if the timer is being constantly run, `false` otherwise.
 `getRepetitions()` | Returns the number of current repetition.
 
 **Examples**
