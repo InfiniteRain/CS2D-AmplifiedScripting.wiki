@@ -1,6 +1,6 @@
 ### 2.2.4 - Timer
 
-The timer class, declared as `cas.timer`, holds the same functionality as the standard timers of CS2D API, but is much more user friendly to use. First of all, you don't pass a string as an argument to represent the function, but instead, you pass the function itself. Moreover, it supports more than one parameter, as apposed to standard timers of CS2D API.
+The timer class, declared as `cas.timer`, holds the same functionality as the standard timers of CS2D API, but is much more user friendly. First of all, you don't pass a string as an argument to represent the function, but instead, you pass the function itself. Moreover, it supports more than one parameter, as apposed to standard timers of CS2D API.
 
 Each instance has a function tied to it, so a timer can easily be stopped/started without worrying about it accidentally stopping the wrong timer or all timers altogether. This prevents a lot of bugs.
 
