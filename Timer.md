@@ -8,7 +8,7 @@ Each instance has a function tied to it, so a timer can easily be stopped/starte
 
 Parameters | Description
 --- | ---
-`new(func)` | The timer function, which is represented by `func` parameter, is the function which runs during each of the timer's cycle.
+`new(func)` | The timer function, which is represented by `func` parameter, is the function which runs during each cycle of the timer.
 
 **Destructor**
 
