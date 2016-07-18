@@ -17,4 +17,4 @@ Method name | Description
 
 ---
 
-[Section 2.2.4 - Timer]()
+[Section 2.2.4 - Timer](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Timer#224---timer)
