@@ -13,7 +13,7 @@
 &emsp;&emsp;[2.2.1 - Color](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Color#221-color)<br>
 &emsp;&emsp;[2.2.2 - Debug](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Debug#222---debug)<br>
 &emsp;&emsp;[2.2.3 - Console](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Console#223---console)<br>
-&emsp;&emsp;[2.2.4 - Timer]()<br>
+&emsp;&emsp;[2.2.4 - Timer](https://github.com/InfiniteRain/CS2D-AmplifiedScripting/wiki/Timer#224---timer)<br>
 &emsp;&emsp;[2.2.5 - Hook]()<br>
 &emsp;&emsp;[2.2.6 - Item]()<br>
 &emsp;&emsp;&emsp;[2.2.6.1 - Item Type]()<br>
