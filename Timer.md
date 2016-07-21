@@ -25,7 +25,7 @@ Method name | Description
 `stop()` | Stops the timer.
 `isRunning()` | Returns `true` if the timer is currently running (constantly or not), `false` otherwise.
 `isRunningConstantly()` | Returns `true` if the timer is being constantly run, `false` otherwise.
-`getRepetitions()` | Returns the number of current repetition.
+`getRepetitions()` | Returns the number of the current repetition.
 
 **Examples**
 
