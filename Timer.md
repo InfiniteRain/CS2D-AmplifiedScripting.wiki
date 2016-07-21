@@ -20,9 +20,9 @@ Parameters | Description
 
 Method name | Description
 --- | ---
-<code>start(milliseconds,&nbsp;repetitions&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` with `repetitions` repetitions. If any extra parameters passed, they get passed to the timer function.
-<code>startConstantly(milliseconds&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` with infinite repetitions. If any extra parameters passed, they get passed to the timer function.
-`stop()` | Stops the timer.
+<code>start(milliseconds,&nbsp;repetitions&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` with `repetitions` repetitions. If any extra parameters passed, they get passed to the timer function. Returns `self`.
+<code>startConstantly(milliseconds&nbsp;[,&nbsp;...])</code> | Starts the timer with the interval of `milliseconds` with infinite repetitions. If any extra parameters passed, they get passed to the timer function. Returns `self`.
+`stop()` | Stops the timer. Returns `self`.
 `isRunning()` | Returns `true` if the timer is currently running (constantly or not), `false` otherwise.
 `isRunningConstantly()` | Returns `true` if the timer is being constantly run, `false` otherwise.
 `getRepetitions()` | Returns the number of the current repetition.
