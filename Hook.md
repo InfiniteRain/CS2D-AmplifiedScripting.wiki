@@ -40,12 +40,12 @@ Method name | Description
 
 **Examples**
 
-    MINUTE = cas.hook.add("minute", function()
+    MINUTE = cas.hook.new("minute", function()
         cas.game.messageToChat("This is an ad.")
         cas.game.messageToChat("Shows up every minute.")
     end)
     
-    SPAWN = cas.hook.add("spawn", function(player)
+    SPAWN = cas.hook.new("spawn", function(player)
         return {cas.item.type.laser, cas.item.type.superarmor}
     end)
 
