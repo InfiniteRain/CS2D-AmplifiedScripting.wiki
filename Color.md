@@ -30,10 +30,10 @@ Field name | Description
 
 Method name | Description
 --- | ---
-`setRGB(red, green, blue)` | Sets the color values the instance should represent.
-`setRed(red)` | Sets the red value of the instance.
-`setGreen(green)` | Sets the green value of the instance.
-`setBlue(blue)` | Sets the blue value of the instance.
+`setRGB(red, green, blue)` | Sets the color values the instance should represent. Returns `self`.
+`setRed(red)` | Sets the red value of the instance. Returns `self`.
+`setGreen(green)` | Sets the green value of the instance. Returns `self`.
+`setBlue(blue)` | Sets the blue value of the instance. Returns `self`.
 `getRGB()` | Returns the red, green and blue values (three values).
 `getRed()` | Returns the red value of the instance.
 `getGreen()` | Returns the green value of the instance.
