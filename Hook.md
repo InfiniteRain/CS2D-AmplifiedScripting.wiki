@@ -23,3 +23,32 @@ Aside from aforementioned changes, the general way of how the hooks work hasn't 
 Parameters | Description
 --- | ---
 <code>new(hook,&nbsp;func&nbsp;[,&nbsp;priority&nbsp;[,&nbsp;label]])</code> | Hooks the function `func` to the `hook` hook. The `hook` parameter should be a string representing the hook. In CAS the names weren't changed, so use the hook names found in the standard API. Note that the `func` has to be a function, not a string! The `priority` parameter is used to define the priority of this hook's execution. The `label` parameter is used to set a custom label for the hook. The label appears in the console when the hook is defined/freed, similarly to how it is in the standard API.
+
+**Destructor**
+
+| Description |
+| --- |
+| Aside from properly disposing of the instance (freeing the associated memory), the destructor also frees the hook. |
+
+**Instance methods**
+
+Method name | Description
+--- | ---
+`free()` | Frees the hook (stops the execution).
+`getFunction()` | Returns the function of the hook.
+`setFunction(func)` | Replaces the current hooked function with function identified as `func`.
+
+**Examples**
+
+    MINUTE = cas.hook.add("minute", function()
+        cas.game.messageToChat("This is an ad.")
+        cas.game.messageToChat("Shows up every minute.")
+    end)
+    
+    SPAWN = cas.hook.add("spawn", function(player)
+        return {cas.item.type.laser, cas.item.type.superarmor}
+    end)
+
+-----
+
+[Section 2.2.6 - Item]()
