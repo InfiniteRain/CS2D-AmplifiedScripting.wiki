@@ -30,7 +30,7 @@ Field name | Description
 
 Method name | Description
 --- | ---
-`setRGB(red, green, blue)` | Sets the color values the instance should represent. Returns `self`.
+<code>setRGB(red,&nbsp;green,&nbsp;blue)</code> | Sets the color values the instance should represent. Returns `self`.
 `setRed(red)` | Sets the red value of the instance. Returns `self`.
 `setGreen(green)` | Sets the green value of the instance. Returns `self`.
 `setBlue(blue)` | Sets the blue value of the instance. Returns `self`.
