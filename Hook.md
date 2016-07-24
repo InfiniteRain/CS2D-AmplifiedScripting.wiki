@@ -1,6 +1,6 @@
 ### 2.2.5 - Hook
 
-The hook class, declared as `cas.hook`, is where the hook functionality of CAS at. Aside from providing the basic hook functionality, it also handles the translation of standard hook parameters into the classes of CAS. For example, the first parameter of `join` hook in the standard API would be the player ID, but in CAS the player ID gets replaced with the player instance, which allows a quicker and more efficient way of controlling the players without using the parse command.
+The hook class, declared as `cas.hook`, is where the hook functionality of CAS at. Aside from providing the basic hook functionality, it also handles the translation of standard hook parameters into the classes of CAS. For example, the first parameter of `join` hook in the standard API is the player ID, but in CAS the player ID gets replaced with the player instance, which allows a quicker and more efficient way of controlling the players without using the parse command.
 
 **List of translated parameters**
 
