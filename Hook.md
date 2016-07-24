@@ -8,6 +8,8 @@ Standard API parameter | Translated into CAS class | Affected hooks | Notes
 --- | --- | ---
 Image ID | `cas._image` | `hitzone` | N/A
 Player ID | `cas.player` | `attack`, `attack2`, `bombdefuse`, `bombexplode`, `bombplant`, `break`, `build`, `buildattempt`, `buy`, `clientdata`, `collect`, `die`, `dominate`, `drop`, `flagcapture`, `flagtake`, `flashlight`, `hit`, `hitzone`, `hostagerescue`, `join`, `kill`, `leave`, `menu`, `move`, `movetile`, `name`, `objectdamage`, `objectkill`, `objectupgrade`, `projectile`, `radio`, `rcon`, `reload`, `say`, `sayteam`, `select`, `serveraction`, `shieldhit`, `spawn`, `spray`, `suicide`, `team`, `use`, `usebutton`, `vipescape`, `vote`, `walkover` | In case of player ID being 0, teh translated value will be `false` and NOT an instance of `cas.player`.
-Item type | `cas.item.type` | `buy`, `collect`, `die`, `drop`, `hit`, `hitzone`, `kill`, `projectile`, `select`, `shieldhit`, `walkover`
-Item | `cas.item` | `walkover` \| **EXCEPTIONS:** `collect`, `drop`; since at the time of execution, the items don't actually exist. 
+Item type | `cas.item.type` | `buy`, `collect`, `die`, `drop`, `hit`, `hitzone`, `kill`, `projectile`, `select`, `shieldhit`, `walkover` | N/A
+Item | `cas.item` | `walkover` \| **EXCEPTIONS:** `collect`, `drop`; since at the time of execution, the items don't actually exist.  | N/A
+
+
 Dynamic Object ID | `cas`
