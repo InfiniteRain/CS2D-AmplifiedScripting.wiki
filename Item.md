@@ -43,4 +43,4 @@ Method name | Description
 
 ---
 
-[Section 2.2.6.1 - Item type]()
+[Section 2.2.6.1 - Item Type]()
