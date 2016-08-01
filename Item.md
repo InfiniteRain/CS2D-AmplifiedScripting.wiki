@@ -33,4 +33,14 @@ Method name | Description
 `hasFadeoutTimer()` | Returns true if the item has a fadeout timer. The item has a fadeout timer when the item was dropped by a player. Exceptions are when the server has a setting which prevents the items from fading out or when the server is on a gamemode which prevents the items from fading out.
 `getDropTimer()` | Returns how long ago (in seconds) the item was dropped.
 `remove()` | Removes the item.
-<code>setAmmo(ammoin,&nbsp;ammo)</code> | Sets the ammo of the item. 
+<code>setAmmo(ammoin,&nbsp;ammo)</code> | Sets the ammo of the item. If either of arguments are set to false, then the ammo in the corresponding slot won't get changed.
+
+**Examples**
+
+    WALKOVER = cas.hook.new("walkover", function(player, item, itemType, ain, a, mode) 
+        player:messageToChat(item:getName())
+    end)
+
+---
+
+[Section 2.2.6.1 - Item type]()
