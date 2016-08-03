@@ -110,10 +110,12 @@ Method name | Description
 `spawn(x, y)` | Spawn the item on the position identified by the `x` and `y` parameters.
 <code>spawnProjectile(player,&nbsp;x,&nbsp;y,&nbsp;flyDistance,&nbsp;angle)</code> | Spawns a projectile, owner of which is identified by the `player` parameter, position of which is identified by the `x` and `y` parameters, fly distance of which is identified by the `flyDistance` parameter and angle of which is identified by the `angle` parameter.
 
---- 
-
 **Examples**
 
     WALKOVER = cas.hook.new("walkover", function(player, item, itemType, ain, a, mode) 
         player:messageToChat(itemType:getName())
     end)
+
+---
+
+[Section 2.2.7 - Player]()
