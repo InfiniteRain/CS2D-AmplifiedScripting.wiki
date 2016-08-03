@@ -1,8 +1,8 @@
 #### 2.2.6.1 - Item Type
 
-The item type class, declared as `cas.item.type`, is a subclass of `cas.item` which is used for easier item type representation as well as more user friendly information extraction. All existing item types are represented by the static fields of this class. So for example, if you want to get the reload time of a laser, instead of writing `itemtype(45, "reload")` you write `cas.item.type.laser:getReloadTime()`. It does make the line a tad bit longer, but with that you don't have to memorize the type ID's of the items. It also makes the code way more readable.
+The item type class, declared as `cas.item.type`, is a subclass of `cas.item` which is used for easier item type representation as well as more user friendly information extraction. All existing item types are represented by the static fields of this class. So for example, if you want to get the reload time of a laser, instead of writing `itemtype(45, "reload")` you write `cas.item.type.laser:getReloadTime()`. It does make the line a tad bit longer, but with that you don't have to memorize the type ID's of the items. It also makes the code way more readable. This class does not allow the user to instantiate itself, stuff like instantiation gets handled entirely by the CAS.
 
-Each of the item types is represented by a static field, as shown in a table below.
+As stated above, each of the item types is represented by a static field, as shown in a table below.
 
 **Item types represented by the static fields**
 
@@ -80,3 +80,34 @@ Field name | Corresponding item
 <code>cas.item.type.claw</code> | Claw
 <code>cas.item.type.mp5</code> | MP5
 <code>cas.item.type.sg552</code> | SG552
+
+**Static methods**
+
+Method name | Description
+--- | ---
+`typeExists(typeID)` | Checks if the item with the numeric type ID of `typeID` exists.
+`getInstance(typeID)` | Takes in the numeric item type identified by `typeID` and returns the instance of `cas.item.type` associated with this item.
+
+**Instance methods**
+
+Method name | Description
+--- | ---
+`getType()` | Returns the numeric type ID of the item.
+`getName()` | Returns the name of the item.
+`getDamage()` | Returns the damage dealt by the item.
+`getFirstScopeDamage()` | Returns the damage dealt by the first scope of the item. If the item does not have the first scope, error will be thrown.
+`getSecondScopeDamage()` | Returns the damage dealt by the second scope of the item. If the item does not have the second scope, error will be thrown.
+`getSecondaryAttackDamage()` | Returns the damage dealt by the secondary attack mode. If the item does not have the secondary attack mode, error will be thrown.
+`getFireRate()` | Returns the fire rate of the item.
+`getReloadTime()` | Returns the reload time of the item.
+`getAmmo()` | Returns the amount of ammo that can be carried with the item.
+`getAmmoIn()` | Returns the amount of ammo that can be put into the weapon.
+`getPrice()` | Returns the price of the weapon.
+`getRange()` | Returns the firing range of the item.
+`getDispersion()` | Returns the firing dispersion of the item.
+`getHUDSlot()` | Returns the HUD slot of the item.
+`getRecoil()` | Returns the recoil of the item.
+`spawn(x, y)` | Spawn the item on the position identified by the `x` and `y` parameters.
+<code>spawnProjectile(player,&nbsp;x,&nbsp;y,&nbsp;flyDistance,&nbsp;angle)</code> | Spawns a projectile, owner of which is identified by the `player` parameter, position of which is identified by the `x` and `y` parameters, fly distance of which is identified by the `flyDistance` parameter and angle of which is identified by the `angle` parameter.
+
+
