@@ -1,6 +1,6 @@
 ### 2.2.6 - Item
 
-The item class, declared as `cas.item`, is used for CS2D item management. This class removes the need of using parse commands to affect the item or annoying `item` command to extract the information from the item. Instead, it uses user friendly methods. The instances of `cas.item` usually come from hooks or from the `cas.item.getItems()` method. This class does not allow the user to instantiate itself, stuff like that gets handled by the CAS.
+The item class, declared as `cas.item`, is used for CS2D item management. This class removes the need of using parse commands to affect the item or annoying `item` command to extract the information from the item. Instead, it uses user friendly methods. The instances of `cas.item` usually come from hooks or from the `cas.item.getItems()` method. This class does not allow the user to instantiate itself, stuff like instantiation gets handled entirely by the CAS.
 
 **Destructor**
 
