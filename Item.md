@@ -12,15 +12,15 @@ The item class, declared as `cas.item`, is used for CS2D item management. This c
 
 Method name | Description
 --- | ---
-`idExists(itemID)` | Checks if the item with the ID (actual ID of the item in the standard API) of `itemID` exists.
-`getInstance(itemID)` | Takes in the item ID identified by `itemID` and returns the instance of `cas.item` associated with this item.
+`idExists(itemID)` | Checks if the item with the numeric ID of `itemID` exists.
+`getInstance(itemID)` | Takes in the numeric item ID identified by `itemID` and returns the instance of `cas.item` associated with this item.
 `getItems()` | Returns a table of all the items (instances of `cas.item`) on the server.
 
 **Instance methods**
 
 Method name | Description
 --- | ---
-`getItemID()` | Returns the item ID of the item.
+`getItemID()` | Returns the numeric item ID of the item.
 `getName()` | Returns the name of the item.
 `getType()` | Returns an instance of `cas.item.type` which represents the type of the item.
 `getPlayer()` | Returns an instance of `cas.player` which represents the player this item is being carried by. Returns `false` if the item is not being carried by any player.
