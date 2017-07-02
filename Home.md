@@ -8,4 +8,3 @@ Useful links:
 
 * [Unreal Software](http://www.unrealsoftware.de)
 * [My profile on Unreal Software](http://unrealsoftware.de/profile.php?userid=16770)
-* [My GitHub](https://github.com/InfiniteRain/)
