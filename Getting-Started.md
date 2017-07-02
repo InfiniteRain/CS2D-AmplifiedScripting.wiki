@@ -10,7 +10,7 @@ In order to properly install this API, first of all, download it, then put the f
 
 So let's start out by writing our first little mod. If you don't want to waste your time on that, feel free to proceed to the next section for more detailed information. 
 
-We all start with a shitty classes script but what I'm going to show you today is something just as cancerous - a hat script.
+We all start with a crappy classes script but what I'm going to show you today is something just as bad - a hat script.
 
 First of all, of course, we have to load the CAS module, as shown above.
 
