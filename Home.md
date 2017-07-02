@@ -2,7 +2,7 @@
 
 This is where all of the documentation is. Use this page for reference if you meet any difficulties or just need some basic information on what this API is all about.
 
-If you've found a bug and wish to report it, make a PM to Infinite Rain on Unreal Software (USGN ID is 16770) with a detailed report of what is wrong and proper steps to reproduce the bug, since I'm not a magician and I won't know what's up unless you try hard to explain it to me.
+If you've found a bug and wish to report it, make a PM to Infinite Rain on Unreal Software (USGN ID is 16770) with a detailed report of what is wrong and proper steps to reproduce the bug, since I'm not a magician and I won't know what's up unless you explain it to me.
 
 Useful links:
 
